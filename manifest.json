@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "revision": 19,
-  "published": "2026-12-14",
-  "file": "catalog-21eebdc26553433385dfffefcef438d8990946560dad3ada74b2fdb7a649c164.json",
-  "sha256": "21eebdc26553433385dfffefcef438d8990946560dad3ada74b2fdb7a649c164",
-  "bytes": 6524038,
-  "records": 6592
+  "revision": 20,
+  "published": "2026-12-23",
+  "file": "catalog-fd856ca9ace84843c17eed1a8e89e60d47f0378c5c8e4dff4e9c0c8b40256ac1.json",
+  "sha256": "fd856ca9ace84843c17eed1a8e89e60d47f0378c5c8e4dff4e9c0c8b40256ac1",
+  "bytes": 6539958,
+  "records": 6608
 }
